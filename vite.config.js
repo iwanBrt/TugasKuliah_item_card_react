@@ -10,4 +10,6 @@ export default defineConfig({
       },
     }),
   ],
+  // Pindahkan 'base' ke sini (sejajar dengan plugins, bukan di dalamnya)
+  base: "/TugasKuliah_item_card_react/",
 })
