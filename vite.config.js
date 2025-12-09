@@ -10,6 +10,8 @@ export default defineConfig({
       },
     }),
   ],
-  // Pindahkan 'base' ke sini (sejajar dengan plugins, bukan di dalamnya)
-  base: "/TugasKuliah_item_card_react/",
+  // Use a relative base so the build works on GitHub Pages and Vercel
+  // - For GitHub Pages (repo pages) an absolute base like '/repo-name/' also works,
+  //   but using './' makes the build portable to hosting that serves at root (Vercel).
+  base: './',
 })
